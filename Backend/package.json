@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node --watch src/server.js",
+    "build": "npm run check",
     "start": "node src/server.js",
     "check": "node --check src/server.js && node --check src/app.js"
   },
